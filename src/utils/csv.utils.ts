@@ -12,8 +12,7 @@ export const removeHeaderRow = (
   const regex = new RegExp(delimiter, 'g');
 
   return csvRows.filter((row, index) =>
-    index === 0 ? row.replace(regex, '') !== '' : true,
-  );
+    index === 0 ? row.replace(regex, '') !== '' : true,);
 };
 
 export const removeHeaderColumn = (
