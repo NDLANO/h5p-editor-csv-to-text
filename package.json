@@ -23,7 +23,7 @@
   "homepage": "https://github.com/NDLANO/h5p-editor-csv-to-text#readme",
   "dependencies": {
     "h5p-utils": "^4.0.0",
-    "type-fest": "^5.10.0"
+    "type-fest": "^6.0.3"
   },
   "devDependencies": {
     "@babel/preset-env": "^8.0.7",
